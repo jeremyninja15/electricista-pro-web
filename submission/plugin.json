@@ -39,7 +39,9 @@
         "websiteURL": "https://jeremyninja15.github.io/electricista-pro-web/",
         "supportURL": "https://jeremyninja15.github.io/electricista-pro-web/soporte.html",
         "privacyPolicyURL": "https://jeremyninja15.github.io/electricista-pro-web/privacidad.html",
-        "termsOfServiceURL": "https://jeremyninja15.github.io/electricista-pro-web/terminos.html"
+        "termsOfServiceURL": "https://jeremyninja15.github.io/electricista-pro-web/terminos.html",
+        "logo": "assets/electricista-pro-icon.png",
+        "composerIcon": "assets/electricista-pro-icon.png"
       },
       "review": {
         "prompts": [
