@@ -4,11 +4,12 @@ Fecha: 8 de diciembre de 2026.
 
 ## Completado
 - Sitio estático con inicio, soporte, privacidad y términos.
-- GitHub Pages: flujo propio de dos trabajos completado con resultado SUCCESS en el commit 6cdf1e995421f0cd3cd44f95fd24a772ee983678.
-- Icono PNG cuadrado de 256×256 px subido a assets/electricista-pro-icon.png y referenciado en el manifiesto.
+- GitHub Pages: flujo propio de dos trabajos completado con resultado SUCCESS en el commit 4696a5bc8bbc5173506ec904f587a83ba0059608.
+- Icono PNG cuadrado de 256×256 px subido y referenciado en el paquete portable.
 - Desarrollador declarado: Jeremy Louis.
 - Países: todos los disponibles (publication.countries vacío).
 - Comercio: no hay pagos ni compras.
+- Paquete portable en submission/package con plugin.json, mcp.json, nueve skills e icono PNG; ZIP generado como artefacto de GitHub Actions (run 48184219736, descarga disponible hasta 7 de enero de 2027).
 - Cinco casos positivos y tres negativos redactados a partir de las herramientas reales.
 - Pruebas directas de las seis herramientas realizadas desde ChatGPT antes y después de actualizar dependencias; todas respondieron con resultados coherentes.
 - Las seis herramientas MCP exponen readOnlyHint=true, openWorldHint=false y destructiveHint=false.
@@ -17,7 +18,7 @@ Fecha: 8 de diciembre de 2026.
 - Último build de Railway: SUCCESS y npm audit informó "found 0 vulnerabilities".
 
 ## Pendiente antes de enviar a revisión
-1. Verificar las cuatro URLs públicas desde un navegador externo y revisar su contenido publicado.
+1. Abrir las cuatro URLs públicas desde un navegador externo y confirmar visualmente el contenido publicado.
 2. Grabar y alojar una demo real de la versión que se enviará; todavía no existe una grabación verificada.
 3. Ejecutar los tres casos negativos y los casos oficiales en el portal de revisión.
 4. Completar la verificación de identidad del publicador Jeremy Louis en el portal.
