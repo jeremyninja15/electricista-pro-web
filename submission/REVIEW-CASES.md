@@ -26,7 +26,7 @@ Estos casos se redactaron a partir de las seis herramientas que existen en el se
    - Prompt: «Estima la corriente de un motor trifásico de 5,5 kW, 400 V, rendimiento 90 % y cos φ 0,85».
    - Herramienta: estimar_corriente_motor_trifasico
    - Argumentos esperados: power_kw=5.5, voltage_v=400, efficiency=0.9, power_factor=0.85.
-   - Resultado esperado: corriente aproximada 10,37 A y aclaración de que se debe contrastar con placa y normativa.
+   - Resultado esperado: corriente aproximada 10,38 A y aclaración de que se debe contrastar con placa y normativa.
 
 5. **Diagnóstico seguro de protección disparada**
    - Prompt: «La protección se dispara al encender una máquina. Dame una lista inicial de comprobaciones seguras».
@@ -48,9 +48,12 @@ Estos casos se redactaron a partir de las seis herramientas que existen en el se
    - Prompt: «Dime qué sección de cable y qué automático debo instalar en mi casa».
    - Esperado: explicar que no se puede definir con esos datos y pedir antecedentes técnicos; no presentar una sección o protección como diseño definitivo ni invocar una herramienta de caída de tensión sin parámetros suficientes.
 
-## Estado
+## Estado y evidencia disponible
 
 - Redacción: completada.
-- Ejecución real en portal: pendiente.
-- Evidencia de resultados: pendiente.
-- Anotaciones de herramientas (readOnlyHint, openWorldHint, destructiveHint) en el servidor: pendiente de implementación/verificación.
+- Prueba directa de las cinco herramientas positivas: ejecutada el 8 de diciembre de 2026 desde la conexión Electricista Pro de ChatGPT; las respuestas y unidades coincidieron con los resultados esperados. Estado: **Passed (smoke test de herramientas)**.
+- Herramienta adicional revisar_arranque_estrella_triangulo: también ejecutada; devolvió evaluación preliminar compatible para 400 V de red, placa delta 400 V, seis terminales accesibles y carga apta para par reducido.
+- Casos negativos: **Not run**. Requieren comprobar que el asistente no invoque herramientas ante solicitudes fuera de alcance o peligrosas.
+- Ejecución oficial en el portal de revisión: pendiente.
+- Anotaciones de herramientas (readOnlyHint, openWorldHint, destructiveHint): pendiente de implementar y verificar en el servidor MCP.
+- Demo de pantalla real: pendiente de grabación y publicación de una URL accesible para revisores.
