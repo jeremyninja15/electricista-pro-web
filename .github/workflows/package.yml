@@ -1,0 +1,27 @@
+name: Build public plugin ZIP
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'submission/package/**'
+      - '.github/workflows/package.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v5
+      - name: Build ZIP
+        run: |
+          cd submission/package
+          zip -r ../../electricista-pro-public-draft-v1.2.0.zip .
+      - name: Upload package artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: electricista-pro-public-draft-v1.2.0
+          path: electricista-pro-public-draft-v1.2.0.zip
+          if-no-files-found: error
+          retention-days: 30
