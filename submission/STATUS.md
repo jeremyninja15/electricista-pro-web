@@ -9,7 +9,7 @@ Fecha: 8 de diciembre de 2026.
 - Países configurados en el borrador como lista vacía, que representa todos los países disponibles.
 - Declaración de comercio: no hay pagos ni compras.
 - Casos de revisión: cinco positivos y tres negativos redactados a partir de las herramientas reales.
-- Se ejecutaron pruebas directas de las seis herramientas desde ChatGPT; las respuestas coincidieron con los resultados esperados.
+- Se ejecutaron pruebas directas de las seis herramientas desde ChatGPT antes y después de la actualización de dependencias; todas respondieron con los resultados esperados.
 - Código MCP actualizado para exponer anotaciones explícitas readOnlyHint=true, openWorldHint=false y destructiveHint=false en las seis herramientas.
 - Railway conserva su servicio y endpoint; no se migró ni eliminó.
 
